@@ -1,7 +1,8 @@
 Welcome to the BPReader wiki!
 
-- What to do
+- Feature
     - Reads barcode from boarding pass and parses output
+    - Makes barcode image from text input
 
 - Role
 1. 안재현: Graphic, UI Programming
